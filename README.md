@@ -35,7 +35,8 @@ Upload `anim-styles-skill.zip` under Settings, Capabilities, Skills.
 
 - `skills/anim-styles/SKILL.md`: the workflow and the style table.
 - `skills/anim-styles/styles/`: the cards, in four families (cel and 2D, built, living media, 3D and hybrid).
-- `skills/anim-styles/refs/`: plate, character sheet and texture sheet per card, and `gallery.jpg`.
+- `skills/anim-styles/refs/`: plate, character sheet and texture sheet per card, a gallery sheet per family,
+  and `picker.html`, a page to browse, search and pick a style (open it in any browser).
 - `skills/anim-styles/reference/dna/`: what defines each style and what breaks it.
 - `skills/anim-styles/reference/`: direction craft, motion signatures, research notes, a blank test log.
 - `skills/anim-styles/template/prompt.md`: the prompt template with a worked example.

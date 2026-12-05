@@ -1,0 +1,224 @@
+[
+ {
+  "id": "A1",
+  "name": "Storybook Feature",
+  "about": "Soft painted fairy-tale cartoon from the late 1930s, watercolour backgrounds, gentle and lush",
+  "tested": false
+ },
+ {
+  "id": "A2",
+  "name": "80s Anime Cel",
+  "about": "Hand-painted 1980s anime, hard two-tone shadows, film grain, dramatic and moody",
+  "tested": false
+ },
+ {
+  "id": "A3",
+  "name": "Creature-Adventure TV Anime",
+  "about": "Bright late-90s TV anime, bold outlines, simple colours, kid and creature adventures",
+  "tested": false
+ },
+ {
+  "id": "A4",
+  "name": "Golden-Age Slapstick",
+  "about": "1940s chase cartoon, stretchy animals, big takes and wild slapstick gags",
+  "tested": false
+ },
+ {
+  "id": "A5",
+  "name": "Rubber Hose B&W",
+  "about": "Early-1930s black-and-white cartoon, noodle limbs, pie eyes, bouncy and scratchy",
+  "tested": false
+ },
+ {
+  "id": "A6",
+  "name": "Prime-Time Sitcom",
+  "about": "Flat prime-time sitcom cartoon, thick even outline, simple colour, talky comedy",
+  "tested": false
+ },
+ {
+  "id": "A7",
+  "name": "Comedic Noir Cartoon",
+  "about": "Adult TV cartoon played as noir, heavy shadows, dry deadpan comedy",
+  "tested": false
+ },
+ {
+  "id": "A8",
+  "name": "Mid-Century Editorial 2D",
+  "about": "Mid-century magazine illustration in motion, flat shapes, limited palette, stylish",
+  "tested": false
+ },
+ {
+  "id": "A9",
+  "name": "Lo-Fi Sunset 2D",
+  "about": "Calm lo-fi 2D, sunset gradients, clean line, quiet everyday moments",
+  "tested": false
+ },
+ {
+  "id": "A10",
+  "name": "Deadpan Flat",
+  "about": "Flat cartoon with cobalt shadows and a blank deadpan face, dry what-if comedy",
+  "tested": true
+ },
+ {
+  "id": "B1",
+  "name": "Claymation",
+  "about": "Stop-motion clay puppets with thumbprints, on handmade miniature sets",
+  "tested": false
+ },
+ {
+  "id": "B2",
+  "name": "Needle-Felt Wool",
+  "about": "Stop-motion fuzzy wool felt figures, soft and cosy",
+  "tested": false
+ },
+ {
+  "id": "B3",
+  "name": "Paper Cut-Out",
+  "about": "Flat paper cut-out puppets on layered paper, jerky and handmade",
+  "tested": false
+ },
+ {
+  "id": "B4",
+  "name": "Papier-Mache",
+  "about": "Lumpy painted papier-mache puppets, rough newspaper texture, carnival feel",
+  "tested": false
+ },
+ {
+  "id": "B5",
+  "name": "Marionette Theatre",
+  "about": "Carved wooden string puppets on a small theatre stage",
+  "tested": false
+ },
+ {
+  "id": "B6",
+  "name": "Tokusatsu Suitmation",
+  "about": "Rubber-suit monsters and robots on miniature cities, old Japanese monster-movie feel",
+  "tested": false
+ },
+ {
+  "id": "C1",
+  "name": "Sumi-e Ink",
+  "about": "Black ink wash on rice paper that bleeds and blooms as things move",
+  "tested": false
+ },
+ {
+  "id": "C2",
+  "name": "Painted Silk",
+  "about": "Delicate painting on silk, flowing pigment, classical and elegant",
+  "tested": false
+ },
+ {
+  "id": "C3",
+  "name": "Paint-on-Glass",
+  "about": "Thick wet oil paint pushed around on glass, smeary and dreamlike",
+  "tested": false
+ },
+ {
+  "id": "C4",
+  "name": "Charcoal Noir",
+  "about": "Smudgy charcoal drawing with erased trails, dark and gritty",
+  "tested": false
+ },
+ {
+  "id": "C5",
+  "name": "Marker Doodle",
+  "about": "Felt-tip marker doodles on white paper, wobbly and playful",
+  "tested": false
+ },
+ {
+  "id": "C6",
+  "name": "Illuminated Manuscript",
+  "about": "Medieval manuscript page with gold leaf, figures moving in the margins",
+  "tested": false
+ },
+ {
+  "id": "C7",
+  "name": "Embroidery Tapestry",
+  "about": "Stitched embroidery on cloth, thread figures that restitch as they move",
+  "tested": false
+ },
+ {
+  "id": "C8",
+  "name": "Marbled Paper",
+  "about": "Swirling marbled paper shapes, liquid colour patterns",
+  "tested": false
+ },
+ {
+  "id": "C9",
+  "name": "Screen-Print Poster",
+  "about": "Screen-print poster, two or three flat inks, halftone dots, bold and graphic",
+  "tested": false
+ },
+ {
+  "id": "C10",
+  "name": "RGB Phosphor CRT",
+  "about": "Glowing dots on an old CRT screen, scanlines and colour fringing",
+  "tested": false
+ },
+ {
+  "id": "C11",
+  "name": "Storybook Gouache",
+  "about": "Cosy gouache picture-book painting, chalky and warm",
+  "tested": false
+ },
+ {
+  "id": "C12",
+  "name": "Glow Webtoon",
+  "about": "Soft glowing digital webtoon, pastel light, romantic",
+  "tested": false
+ },
+ {
+  "id": "D1",
+  "name": "Painterly 3D",
+  "about": "3D with visible brushstrokes, like a moving painting; also a comic-book variant",
+  "tested": false
+ },
+ {
+  "id": "D2",
+  "name": "Feature 3D",
+  "about": "Polished big-studio 3D cartoon, big eyes, soft warm light",
+  "tested": false
+ },
+ {
+  "id": "D3",
+  "name": "Toon in Live Action",
+  "about": "Hand-drawn cartoon characters inside real filmed places",
+  "tested": false
+ },
+ {
+  "id": "D4",
+  "name": "Creature VFX in Live Action",
+  "about": "A realistic creature or monster in real footage",
+  "tested": false
+ },
+ {
+  "id": "D5",
+  "name": "Living Action Figures",
+  "about": "Toy action figures come alive in real rooms, plastic joints and all",
+  "tested": false
+ },
+ {
+  "id": "D6",
+  "name": "Photoreal Toon Wildlife",
+  "about": "Real-looking animals with cartoon faces doing slapstick, shot like a nature documentary",
+  "tested": true
+ },
+ {
+  "id": "D7",
+  "name": "Puppet Film",
+  "about": "3D that looks like handmade puppets filmed on small sets",
+  "tested": false
+ },
+ {
+  "id": "D8",
+  "name": "Retro Game 3D",
+  "about": "Chunky low-poly 90s video game graphics; also a smoother PS2 cutscene variant",
+  "tested": true
+ },
+ {
+  "id": "D9",
+  "name": "Sketchy 3D",
+  "about": "Matte 3D figures with pencil lines drawn over them, in a painted watercolour world",
+  "tested": true
+ }
+]

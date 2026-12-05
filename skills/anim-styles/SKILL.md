@@ -94,6 +94,19 @@ untested in omni. Anchors: which images ship in `refs/<ID>/`.
 can freeze that into a mapped texture. On those cards the plate is scoped to the bare surface only, and the
 first test is an A/B: plate attached vs no plate.
 
+**When the person has not named a style** (or says "show me the styles"), never make them recall names:
+
+- If they described a look in plain words, match it against `refs/styles.json` (one plain line per style)
+  and offer the two or three closest, each with its line and its row cut from the family sheet.
+- Otherwise show pictures, one family at a time so nothing is small: `refs/gallery_A.jpg` (cel and 2D),
+  `gallery_B.jpg` (built), `gallery_C.jpg` (living media), `gallery_D.jpg` (3D and hybrid). Each row is
+  plate, character, textures, shown whole. Ask which family first if they have no idea at all.
+- For browsing on their own, open `refs/picker.html`: search by description, filter by family, click an
+  image to enlarge, and "Use this style" copies `/anim-styles <ID> <name>:` ready to paste with the idea.
+- Accept an ID, a name, a description or "the clay one" as the answer.
+
+`python scripts/refs.py gallery` rebuilds the sheets and the picker after any anchor changes.
+
 Read only the card file you need. Every card has the same fields: **Plate** (image prompt for an empty
 environment in the medium), **Sheet** (image prompt for a character in the medium), **Style** (goes into the
 video prompt verbatim), **Camera**, **SFX bed**, **Locks**, a **Test episode**, sometimes **Variants**.

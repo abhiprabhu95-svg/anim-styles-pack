@@ -128,13 +128,17 @@ Stylised 3D, and animated characters mixed with real footage.
 1. **Pick** a style by name, ID or description.
 2. **Pitch**: setting, cast and a beat list. Nothing is generated until you approve it.
 3. **References**: a character sheet per character and an empty location, made in the style using the anchors.
-4. **Direction pass**: shot plan, a labelled angle grid of the location, a state ledger and a clean blockout storyboard, so characters and props stay where they should across cuts.
+4. **Direction pass**: shot plan, a labelled angle grid of the location, a state ledger and a clean blockout storyboard, so characters and props stay where they should across cuts. Claude also asks once whether you want a Blender previz (optional, see below).
 5. **One prompt**: a single Seedance prompt that gives each image its job and adds the style's motion, camera and sound rules.
 6. **Review**: the result is checked against the anchors, and what broke is logged back into the card.
 
 Images attach in this order: character sheets, location, texture sheet, storyboard last.
 
 For a quick look test there is a short mode: one anchor image, a 4 to 6 second shot.
+
+### Optional: Blender previz
+
+For shots where the camera path or layout must be exact (a chase along rooftops, a stunt through a gap, a crowd where one figure must stay findable), a plain 3D blockout can be recorded and attached as a video guide. Boxes and capsules in flat colours fix the camera, route, sizes and timing; the reference images still supply the look. Claude scores each shot, tells you which ones would benefit and asks once. You can skip it, have it built in Blender, or get a spec and build it yourself. Details: `skills/anim-styles/reference/previz.md`.
 
 ## Picking a style
 
@@ -177,7 +181,7 @@ The bundled `sd25-abhi` skill writes the final Seedance prompt.
 | `skills/anim-styles/styles/` | The 37 cards in four family files |
 | `skills/anim-styles/refs/` | Plate, character sheet and texture sheet per style, family gallery sheets, `picker.html` |
 | `skills/anim-styles/reference/dna/` | Theory per style: origin, line, shape, colour, light, surface, motion, camera, three tells, what breaks it |
-| `skills/anim-styles/reference/` | Direction craft, motion signatures, research notes, a blank test log |
+| `skills/anim-styles/reference/` | Direction craft, motion signatures, the optional Blender previz guide, research notes, a blank test log |
 | `skills/anim-styles/template/prompt.md` | The prompt template with a worked example |
 | `skills/sd25-abhi/` | The Seedance 2.5 prompt system |
 
@@ -198,4 +202,4 @@ Section 9 of `SKILL.md` has the full steps, including how to turn any text-to-vi
 
 ## Credits
 
-Card research began from Atomic Gains' "Animation Style Prompts Vol 1" and tapewarp's "Top 8 Seedance Animation Styles"; the cards here are rewritten for a reference-led workflow. The photoreal toon wildlife card was reverse-engineered from a public clip by @john_my07. All anchor images are original generations; the cards name eras and techniques, never properties.
+Card research began from Atomic Gains' "Animation Style Prompts Vol 1" and tapewarp's "Top 8 Seedance Animation Styles"; the cards here are rewritten for a reference-led workflow. The photoreal toon wildlife card was reverse-engineered from a public clip by @john_my07. The optional previz method is adapted from @fotowaala's colour-block previz breakdown. All anchor images are original generations; the cards name eras and techniques, never properties.

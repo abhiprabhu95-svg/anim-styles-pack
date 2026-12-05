@@ -27,6 +27,7 @@ material could never make. Table for every type: `reference/motion-signatures.md
    character sheets and look plate in that medium. The card's texture sheet goes into the video generation
    as its own reference.
 4. **Direction pass** (section 3): rule card, geography, shot plan, angle grid, state ledger, storyboard.
+   Once per piece, after the shot plan, ask the optional Blender previz question (`reference/previz.md`).
 5. **One prompt** (section 4): the card's Style block, camera defaults, SFX bed and locks, assembled with the
    template into one multi-reference generation with timed cuts.
 6. **Generate, review, log** (section 8). The person generates on their Seedance 2.5 host unless they ask
@@ -236,8 +237,17 @@ and the prompt.
 9. The person approves ledger + storyboard before any video credits are spent. Cut times are budgets; final
    timing is set in the edit.
 
-Escalate only if a shot still fails: a first and last frame for that shot, then a 3D blockout as a video
-guide.
+### Optional: Blender previz
+
+A plain 3D blockout recorded as a short video and attached as `@video1` locks camera path, layout and
+timing for shots that words cannot pin down. It is never required. After the shot plan, score each shot
+and ask the person once, with your recommendation first: skip it, build the blockout for the flagged
+shots, hand over a blockout spec, or previz the whole piece. The score, the question to ask, the blockout
+rules, the `@video1` scope line and how the prompt changes are all in `reference/previz.md`. Read it only
+when the person says yes or a shot scores 2 or more.
+
+If a shot still fails without one: first a first and last frame for that shot, then offer the blockout
+again for that shot only.
 
 ## 4. Assemble the prompt
 

@@ -293,6 +293,11 @@ pilot; what failed was shot writing, not style.
 5. Replace music cues with the rhythm they implied, carried by SFX.
 6. Keep the source story as a test episode, add the card to the table as untested, and make its anchors.
 
+**From a clip instead of a prompt.** When the person shows a video and wants that look, read
+`reference/clip-to-card.md`: study frames (what held, what broke), name the two halves of the look (what makes
+it real, what makes it animated), sort into the same slots, write three tells and what breaks it, build
+anchors with the stylised half pushed, then prove the card on a different story.
+
 ## 7. Post (optional, ffmpeg)
 
 - **Stepped timing that will not prompt in:** `-vf "fps=12,fps=24"` forces true twos (use 8 for threes). Apply to
@@ -309,7 +314,8 @@ card, update the Status cell in section 1, and save the best plate, sheet and fr
 
 ## 9. Adding or updating a card and its anchors
 
-1. Write the card in the right family file with the standard fields (section 6 for a translated one).
+1. Write the card in the right family file with the standard fields (section 6 for a translated one,
+   `reference/clip-to-card.md` for one taken from a clip).
 2. Add its row to the table in section 1.
 3. Make the anchors with the card's own Plate and Sheet prompts. For an untested card use a plain standard
    subject so the gallery compares like with like: place = "a small street-corner cafe with one table and a

@@ -200,6 +200,8 @@ python scripts/refs.py gallery
 
 Section 9 of `SKILL.md` has the full steps, including how to turn any text-to-video style prompt into a card.
 
+**Seen a clip with a look you want?** `reference/clip-to-card.md` is the method for reverse-engineering it: study the frames, name what makes it look real and what makes it look animated, write both halves into a card, build the anchors, then prove it on a different story. Card D6 was made this way from one 30-second clip.
+
 ## Credits
 
 Card research began from Atomic Gains' "Animation Style Prompts Vol 1" and tapewarp's "Top 8 Seedance Animation Styles"; the cards here are rewritten for a reference-led workflow. The photoreal toon wildlife card was reverse-engineered from a public clip by @john_my07. The optional previz method is adapted from @fotowaala's colour-block previz breakdown. All anchor images are original generations; the cards name eras and techniques, never properties.

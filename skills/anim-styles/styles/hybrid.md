@@ -309,8 +309,12 @@ on ones throughout but holds the written location better. Write the location int
 turned a Mumbai local into a silver subway car after cut 1), stage helpers on one side of a door in every
 segment, keep the hero an adult and write contact between strangers as help (MAGI-2's filter rejected "late
 teens" pulled "by the wrist"). Both add a music bed despite "(no music)": strip it in post. A second Happy Wan take
-with the train described in full and the helper placed inside the doorway in every segment held the location and
-the staging perfectly (the example prompt), but ran the close-up on ones: twos come per take, not
+with the train described in full and the helper placed inside the doorway in every segment held the location
+(the example prompt), but broke the door beat: at 10 s he lets go before she is through, the doors close with
+her still on the platform, and the next shot has her inside. When a character crosses a threshold, end that
+segment with her already inside and give the doors their own later beat ("she is fully inside, on the camera
+side of the panels, before they start to close"); never let a hand-off and a closing door share one segment. It
+also ran the close-up on ones: twos come per take, not
 per prompt, so budget two takes per shot or step character shots in post (`fps=12,fps=24`). The print layer stays
 strong in close-ups and thins out in 720p wides.
 

@@ -221,6 +221,101 @@ Matte stylised 3D characters with loose pencil strokes drawn over them, inside a
 
 ---
 
+## D10 Spyderverse Animation (comic-print 3D; reverse-engineered and locked 2026-12-08)
+
+**Status: locked.** Engine: Happy Wan (720p tested). Twos are added in post: step character shots with `fps=12,fps=24`, leave camera-only shots on ones. The name is the library label only: prompts describe the look and never name a film, studio or character. Tested prompt: `reference/examples/D10-the-last-local.md`.
+
+A full 3D film redrawn as a printed comic: ink lines inside the forms, halftone and line-screen in the shadow
+turn, colour plates slipping out of register where a camera would blur, saturated coloured light, acting on twos
+under a camera on ones. Each location can be its own print medium, and a cut between places is also a cut
+between media. Goes further than the D1 Comic 3D variant (which is a texture note): this card holds the full
+timing, camera and cutting grammar. Source: an official 2026 animated-feature trailer (3:02, 214 cuts, 0.82 s
+average shot), studied frame by frame on 2026-12-08; the study is kept outside the skill.
+
+What makes it look real: true 3D volume and perspective, computed light and occlusion, cloth with weight, a
+handheld camera that drifts and corrects like live action, lens-like close-ups. What makes it look drawn and
+printed: stepped poses, hand-inked interior lines, dot and line screens for tone, misregistration instead of
+focus blur, posterised flat-colour light, flat 2D effects and comic graphics in the shot. Both halves stay
+firm: lose the 3D and it reads as a motion comic, lose the print and it reads as ordinary feature CG.
+
+**Plate:** A frame from a stylised 3D animated feature drawn and printed like a comic book, full-bleed frame
+filling the entire image edge to edge: `<place>` at night as a fully dimensional 3D set. Painted gouache
+surfaces with visible brush stipple, simplified shapes, hand-inked lines on edges and cracks that taper like a
+brush pen, a regular halftone dot screen and fine diagonal line hatching in the shadows, flat posterised light
+in two or three steps. Saturated coloured light only: a magenta-violet key, a cyan rim on every edge facing the
+other way, warm orange windows. Distant buildings soft through slightly misaligned magenta and cyan colour
+fringes instead of blur. Fine paper grain over the whole frame. The scene is empty of characters.
+
+**Sheet:** Character turnaround, stylised 3D character render drawn over like a printed comic book: the same
+`<character>` shown three times side by side on one continuous flat mid-grey ground that runs edge to edge.
+Left: full body, front. Middle: full body, three-quarter. Right: head and shoulders. Long stylised proportions
+(small head, long legs, big hands and feet), angular graphic face planes, hair in chunky sculpted clumps with a
+few drawn strand lines. Hand-inked lines only inside the forms: eyelid creases, a thick tapered upper lash line,
+brow knots, nose wings, cheek and cloth folds; no outline around the silhouette. Skin and cloth in painted
+gouache with brush stipple, light in two or three flat steps, a halftone dot screen where light turns into
+shadow (dots small on the light side, growing into the shadow), diagonal line hatching in the deepest folds,
+flat white shapes for speculars and catchlights. Lit by a magenta key from the left and a cyan rim from the
+right.
+
+**Anchor lessons (2026-12-08, Nano Banana 2.1):** text alone falls to the drawn half: plates and sheets came back as flat outlined comic illustration with a black line round every silhouette. What fixed it: open the prompt with "a still from a modern stylised 3D CG animated feature film", say "a real 3D render, not a drawing", attach a few close surface patches (skin with halftone and hatching, a fringed distant skyline; no whole faces) with "copy only their surface treatment", and for the sheet also attach the approved plate. Write that the print layer is visible on the full-body figures too, or it only appears in the close-up. Ask for "one continuous grey ground with no horizon or floor line" (round two split into black over grey). A thin contour on the jaw still creeps in; acceptable. Keep the design away from the source film's cast: a red jacket on a teen with twists read as its lead, so the anchor courier became a woman with a high ponytail.
+
+**Style:** Stylised 3D animation drawn and printed like a comic book. Full 3D volume; hand-inked lines sit inside the forms and never outline the silhouette. Tone is printed: halftone dots in the shadow turn, line hatching in deep shadow, flat light in two or three steps. Out-of-focus areas split into offset magenta and cyan fringes, never blur. Light is saturated: a strong coloured key, a complementary rim. Acting is on twos; each line lands on a pose held 0.5 to 1 s, then the next move snaps in; fast action goes to ones for a few frames. The camera moves smoothly on every frame. No motion blur: speed is smears, multiples, speed lines and streaked colour trails. Effects are flat drawn 2D shapes. Paper grain on every frame. Every surface is rendered as on the texture sheet.
+
+**Camera:** live-action handheld with small drift and corrections, even on dialogue. State lens as a field of
+view. Extreme close-ups that crop forehead and chin (eyes, a reflection in a pupil); strong foreground framing
+(bars, a door frame, a shoulder); low dutch fisheye wides for action; straight-down plunges for height; a figure
+hanging upside down into a two-shot. Wides are rare and held long (3-5 s). Action cutting 0.3-1.3 s a shot;
+dialogue as shot / reverse-shot at 1-3 s. A 2-frame flash (0.08 s: a splatter, a flat-colour frame, a
+posterised close-up) can punctuate a turn.
+
+**SFX bed:** dialogue on top; sharp synthetic whooshes into cuts, a hard stab on a style switch or a reveal,
+electric crackle on energy effects, cloth and footsteps close-miked. Before each turn the sound drops to near
+silence for 0.3 to 1.2 s, then the next hit. (no music) in the generation; the source used orchestral hits with
+trap drums and vocal chops, cut to accents rather than to a beat grid. Add score in the edit only if asked.
+
+**Locks:** "ink lines stay inside the forms and never outline the silhouette"; "halftone dots stay in the shadow
+turn, not on lit areas"; "out-of-focus areas split into colour fringes, never blur"; "character acting stays on
+twos with held poses while the camera moves on ones"; "no motion blur"; "light stays saturated and coloured in
+every shot".
+
+**Comic graphics (optional, per shot, never every shot):** a caption box with hand-lettered all-caps text; a
+split screen; radial speed lines behind a face at a peak; black energy dots and bubble dots around a power.
+Never real lettering from an existing property.
+
+**Variants (one per location or emotional state; a cut between them is the storytelling):**
+- **Dark Mirror:** near-black frames, a grid of saturated red windows, magenta tech glow, deep teal shadow,
+  heavier grain, thicker ink. Mask or visor POV through an oval matte with colour fringes.
+- **Watercolour:** pastel lilac, pink and lemon washes; clouds as painted blobs; edges bleed; the background
+  recolours with the character's emotion; a dissolve is paint dripping and running.
+- **Ink Blot:** black-and-white scratchy pen drawing inside a splatter vignette, cut in 2-4 frame flashes.
+- **Home Movie (memories):** warm peach-gold light, soft bloom, the frame inside a rounded dark vignette like a
+  projected home movie, slower shots (2-5 s).
+- **Neon Grid:** a cyan and magenta wire-frame city of glowing lines, data streaks and scan bands.
+- **Pop Burst (peaks only, 2-12 frames):** flat posterised yellow, magenta and cyan with no shading, bold dots,
+  radial speed lines.
+- **Glitch Dissolve:** a figure breaking into pixel squares, shards and offset colour bands.
+
+**Test episode (tested 2026-12-08):** "The Last Local", 15 s, 16:9, 5 cuts. A courier in her early twenties in
+a red jacket races the last local train at a Mumbai station at night; the train's lights smear into a Pop Burst
+frame as she sprints; a held close-up as the doors start to close; a commuter inside the door catches her hand
+and helps her in. Refs: courier sheet, night station plate (base look), texture sheet. Prompt:
+`reference/examples/D10-the-last-local.md`.
+
+**Video lessons (2026-12-08, MAGI-2 1080p vs Happy Wan 720p, same prompt):** timed cuts and a written 12-frame
+Pop Burst land on both. Close-ups keep the print layer (halftone in the shadow turn, interior ink); wides on
+MAGI-2 fall back to plain feature CG. **Happy Wan is the engine for this look:** it is the only one that animates
+on twos (clean held-frame pattern in the close-up, stepped acting under a moving camera in the wide). MAGI-2 runs
+on ones throughout but holds the written location better. Write the location into every segment (Happy Wan
+turned a Mumbai local into a silver subway car after cut 1), stage helpers on one side of a door in every
+segment, keep the hero an adult and write contact between strangers as help (MAGI-2's filter rejected "late
+teens" pulled "by the wrist"). Both add a music bed despite "(no music)": strip it in post. A second Happy Wan take
+with the train described in full and the helper placed inside the doorway in every segment held the location and
+the staging perfectly (the example prompt), but ran the close-up on ones: twos come per take, not
+per prompt, so budget two takes per shot or step character shots in post (`fps=12,fps=24`). The print layer stays
+strong in close-ups and thins out in 720p wides.
+
+---
+
 ## Research check (2026-11-12)
 
 - **D1:** agrees: smooth 3D acting under painted texture, flat 2D effects on twos. A second authentic option is stylised 3D on twos: poses hold two or three frames, drawn smears replace blur, offset colour replaces depth of field, halftone and hatching carry tone. Say which.

@@ -120,6 +120,7 @@ Stylised 3D, and animated characters mixed with real footage.
 | D7 | **Puppet Film** | 3D that looks like handmade puppets filmed on small sets |
 | D8 | **Retro Game 3D** ✓ | Chunky low-poly 90s video game graphics; also a smoother PS2 cutscene variant |
 | D9 | **Sketchy 3D** ✓ | Matte 3D figures with pencil lines drawn over them, in a painted watercolour world |
+| D10 | **Spyderverse Animation** ✓ | 3D characters redrawn as a printed comic: ink lines, halftone dots, colour fringes instead of blur, acting on twos, neon coloured light; each place its own medium |
 
 ✓ = a full piece has been made and approved in this style. The rest have confirmed anchors and are untested in a full piece.
 
@@ -185,7 +186,7 @@ The bundled `sd25-abhi` skill writes the final Seedance prompt.
 | `skills/anim-styles/template/prompt.md` | The prompt template with a worked example |
 | `skills/sd25-abhi/` | The Seedance 2.5 prompt system |
 
-37 cards. Anchor images ship for 37: A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, D1, D2, D3, D4, D5, D6, D7, D8, D9.
+38 cards. Anchor images ship for 38: A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, B1, B2, B3, B4, B5, B6, C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, D1, D2, D3, D4, D5, D6, D7, D8, D9, D10.
 
 ## Add your own style
 

@@ -1,6 +1,6 @@
 ---
 name: anim-styles
-description: 'Anim Styles: one workflow and a library of 37 animation and mixed-media looks for Seedance 2.5 multi-reference (omni) video, each locked two ways: a written card and anchor reference images. Covers cel and 2D (storybook feature, 80s anime, slapstick, rubber hose, sitcom, lo-fi sunset, deadpan flat), built and stop-motion (clay, felt, paper, papier-mache, marionette, tokusatsu), living media (ink, silk, paint-on-glass, charcoal, gouache, webtoon, embroidery, screen print, CRT), and 3D and hybrid (painterly, feature, comic, puppet film, retro game, sketchy 3D, toon in live action, photoreal toon wildlife). Use when the user invokes /anim-styles, names one of these looks for an AI video, asks what animation styles are available, or wants a text-to-video style prompt turned into a reference-led one.'
+description: 'Anim Styles: one workflow and a library of 38 animation and mixed-media looks for Seedance 2.5 multi-reference (omni) video, each locked two ways: a written card and anchor reference images. Covers cel and 2D (storybook feature, 80s anime, slapstick, rubber hose, sitcom, lo-fi sunset, deadpan flat), built and stop-motion (clay, felt, paper, papier-mache, marionette, tokusatsu), living media (ink, silk, paint-on-glass, charcoal, gouache, webtoon, embroidery, screen print, CRT), and 3D and hybrid (painterly, feature, comic, puppet film, retro game, sketchy 3D, Spyderverse animation (comic-print 3D), toon in live action, photoreal toon wildlife). Use when the user invokes /anim-styles, names one of these looks for an AI video, asks what animation styles are available, or wants a text-to-video style prompt turned into a reference-led one.'
 user-invocable: true
 ---
 
@@ -90,6 +90,7 @@ untested in omni. Anchors: which images ship in `refs/<ID>/`.
 | D7 | Puppet Film | styles/hybrid.md | high | |
 | D8 | Retro Game 3D (PS1 low-poly, PS2 cutscene variant) | styles/hybrid.md | high | tested |
 | D9 | Sketchy 3D | styles/hybrid.md | high | tested |
+| D10 | Spyderverse Animation: comic-print 3D (+ Dark Mirror, Watercolour, Ink Blot, Home Movie, Neon Grid, Pop Burst, Glitch variants) | styles/hybrid.md | high | |
 
 "Risky" = the medium itself is the motion (ink dissolving, pigment flowing, thread restitching). A still plate
 can freeze that into a mapped texture. On those cards the plate is scoped to the bare surface only, and the

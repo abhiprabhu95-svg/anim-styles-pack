@@ -5,13 +5,13 @@
   },
   "metadata": {
     "description": "Anim Styles: animation looks for Seedance 2.5.",
-    "version": "1.2.1"
+    "version": "1.3.0"
   },
   "plugins": [
     {
       "name": "anim-styles",
       "source": "./",
-      "description": "37 animation and mixed-media looks for Seedance 2.5 multi-reference video, each locked by a written card and anchor reference images, with one workflow from pitch to prompt."
+      "description": "38 animation and mixed-media looks for Seedance 2.5 multi-reference video, each locked by a written card and anchor reference images, with one workflow from pitch to prompt."
     }
   ]
 }

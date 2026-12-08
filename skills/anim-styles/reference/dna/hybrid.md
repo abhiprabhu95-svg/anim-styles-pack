@@ -172,3 +172,22 @@ Every card in this family is built from two things that normally do not share a 
 4. Watercolour stone wall, uneven grey wash pooling at edges with selective fine ink outlines.
 5. Sunlit ground in rich layered washes with dappled violet shadow, ink-drawn leaves and a pale hazy distance.
 6. One loose dark-blue pencil stroke shown large, waxy grain breaking over the paper tooth.
+
+### D10 Spyderverse Animation (comic-print 3D)
+**Where it comes from:** A late-2010s to 2020s feature-animation approach that renders full 3D, then redraws it as a printed comic: artists ink lines into each pose, tone is replaced by dot and line screens, depth of field is replaced by colour misregistration, and characters are animated on twos under a camera on ones. Later entries give each location its own print medium. Studied from a 2026 trailer (3:02, 214 cuts).
+**Line:** Hand-inked, brush-pen taper, only inside the forms (eyelids, lash line, brows, nose wings, folds); the silhouette is made by colour, not outline.
+**Shape:** Long stylised bodies with small heads and big hands and feet, angular graphic face planes, hair in chunky sculpted clumps.
+**Colour:** Saturated and coloured, never neutral: magenta and violet keys, cyan rims, red window light, warm gold for memories; skin takes the light colour fully.
+**Light:** One strong coloured key and a complementary rim from the opposite side, posterised into two or three flat steps with a hard terminator.
+**Surface:** Painted gouache stipple in skin and walls; halftone dots growing into the shadow turn; diagonal line hatching in deep folds; offset magenta and cyan fringes where focus would blur; fine paper grain.
+**Motion:** Acting on twos with long held poses (0.5-1 s on a line), snapping to ones for a few frames on action; no motion blur, speed carried by smears, multiples, speed lines and streaked colour; 2D effects drawn flat.
+**Camera:** Live-action handheld drift over stepped acting; extreme close-ups, foreground framing, fisheye dutch wides for action, straight-down plunges, upside-down two-shots; rare long-held wides.
+**Three tells:** (1) halftone dots and ink lines inside a fully 3D face; (2) colour fringes where a camera would blur; (3) stepped twos acting under a smoothly moving camera.
+**What breaks it:** Smooth feature CG on ones with motion blur and soft focus (plain D2); a flat outlined cel character on a 3D set; halftone spread evenly over the whole frame like a filter; neutral white light.
+**Texture sheet:**
+1. Violet-lit cheek and nose with a hard terminator, halftone dots growing into the shadow, a tapered ink line on the nose wing.
+2. Chunky sculpted hair clumps with a cyan rim and three drawn strand lines.
+3. Hooded jacket fold in painted gouache with diagonal line hatching in the deep crease.
+4. Brick wall at night under red window light, brush stipple, inked cracks, halftone in the shadow side.
+5. Distant city lights split into offset magenta and cyan colour fringes instead of blur, over fine paper grain.
+6. One halftone gradient shown large: dots small on the light side, merging into flat shadow, beside one tapered brush-pen ink line.

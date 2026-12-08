@@ -3,7 +3,7 @@
 From the 2026-11-12 research (`research/reports/Continuity and storyboarding for AI video.md`, section "Every
 medium runs on three clocks"; sources there). **Pose rate** = how often the figure changes. **Surface rate** =
 how often the texture changes. **Camera rate** = how the camera is allowed to move.
-Tags: [S] sourced, [W] weakly sourced, [I] inferred from how the medium is made. Most surface-rate entries for
+Tags: [S] sourced, [W] weakly sourced, [M] measured frame by frame on a real clip, [I] inferred from how the medium is made. Most surface-rate entries for
 handmade media are [I].
 
 ## Fundamentals
@@ -50,6 +50,7 @@ handmade media are [I].
 | C10 | CRT display | Picture moves normally | **Mask pattern and scanlines are fixed to the glass while the picture moves beneath**; bright areas swell; colour fringes toward corners | Curved glass; dot triads or stripes | mask [S], bloom [W], trails [I] |
 | D1 | Painterly 3D | Smooth 3D acting; flat hand-drawn 2D effects, reportedly on twos | Painted texture with light and shadow painted in | 2D painted backgrounds | [W] / [I] |
 | D1 alt | Stylised 3D on twos | Poses hold two or three frames; smears and drawn lines replace blur; effects pop on as flat shapes | Halftone and hatching for tone | No motion blur; offset colour replaces depth of field | [S] |
+| D10 | Spyderverse Animation | Measured on a 2026 trailer: dialogue on twos with 0.5-1 s holds, bursts on ones for action, back to twos within a few frames | Ink lines redrawn per pose; halftone in the shadow turn only | Camera on ones over stepped acting; no motion blur; colour fringes replace focus blur | [M] |
 | D2 | Feature 3D | Eased arcs, overlap, simulated cloth and hair, on ones | Stable | Shutter motion blur, lens depth of field, correct perspective | [S] |
 | D3 | Toon in live action | Full elastic drawn acting anchored to the plate: **always touching something real**, matched eyelines, real props reacting | Stable cels | Camera moves like live action, so the toon is redrawn in perspective every frame; animated shadow and highlight layers follow the set light | [S] |
 | D5 | Toy / creature hybrid | Physical puppets with limited mechanical ranges; CG doubles animated stiffly to match | Stable | Real light on real puppets | [W] / [I] |

@@ -220,5 +220,11 @@
   "name": "Sketchy 3D",
   "about": "Matte 3D figures with pencil lines drawn over them, in a painted watercolour world",
   "tested": true
+ },
+ {
+  "id": "D10",
+  "name": "Spyderverse Animation",
+  "about": "3D characters redrawn as a printed comic: ink lines, halftone dots, colour fringes instead of blur, acting on twos, neon coloured light; each place its own medium",
+  "tested": true
  }
 ]

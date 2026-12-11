@@ -144,6 +144,10 @@ project starts from pictures.
 `refs/<ID>/texture.jpg` is six swatches in a 3 x 2 grid: skin or main surface, hair or fur, cloth, a hard
 surface, sky or distance, and the style's signature mark shown large. It holds no character and no place, so
 it is the one style reference that cannot leak content. That makes it safe to attach to every generation.
+It can still leak light: the swatches of materials (skin, hair, cloth, hard surface) are lit by one neutral
+warm-white key, so each shows its own colour. A coloured rim baked into a swatch rides into every shot on every
+angle, as on a character sheet. Only a swatch whose colour comes from its own lights (a neon skyline) keeps that
+colour.
 
 - **In the video generation:** attach it after the look plate and before the storyboard, with this scope line:
   ```
@@ -179,6 +183,11 @@ empty margins." Scope line:
 ```
 @image1 = <NAME> | controls: design, proportions, colours and material | the plain ground and side-by-side layout stay out of the shot
 ```
+
+Light the sheet flat and neutral (soft white light, no coloured key or rim gels), whatever the card's scene
+light is. Coloured light baked into a sheet becomes part of the character and follows them into every shot,
+on the same side of the frame, whatever the scene's sources are. The scene light lives in the plate and the
+prompt.
 
 Image-model traps: never write "sheet", "model sheet", "contact sheet", "costume test" or "film strip" in the
 image prompt (it adds labels and borders that the video model copies). Inspect every image and crop stray text

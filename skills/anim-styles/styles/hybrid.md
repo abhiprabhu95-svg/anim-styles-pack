@@ -99,7 +99,7 @@ slight haze on distant rock; locked-off documentary wides with deep focus; physi
 it look animated: oversized eyes, mobile brows and expressive muzzles on otherwise real fur; standing on hind legs;
 gag timing; deadpan reactions to the lens. The joke depends on that contrast, so both halves are written firmly.
 
-**Plate (live action):** a real location photo, or a Nano Banana 2.1 4K plate written as a real camera photograph: "A landscape photograph of `<place>` at 11 am, hard high sun, short shadows,
+**Plate (live action):** a real location photo, or a Nano Banana 3 4K plate written as a real camera photograph: "A landscape photograph of `<place>` at 11 am, hard high sun, short shadows,
 clean deep-blue sky, faint haze on the farthest rock formations, dry scrub and a dusty trail in the foreground,
 taken on a full-frame cinema camera with a 24mm lens at f/8, everything in focus from 2 m to the horizon, warm
 slightly muted colour like daylight film stock. The scene is empty of animals and people." Pick a landscape the
@@ -242,8 +242,9 @@ firm: lose the 3D and it reads as a motion comic, lose the print and it reads as
 filling the entire image edge to edge: `<place>` at night as a fully dimensional 3D set. Painted gouache
 surfaces with visible brush stipple, simplified shapes, hand-inked lines on edges and cracks that taper like a
 brush pen, a regular halftone dot screen and fine diagonal line hatching in the shadows, flat posterised light
-in two or three steps. Saturated coloured light only: a magenta-violet key, a cyan rim on every edge facing the
-other way, warm orange windows. Distant buildings soft through slightly misaligned magenta and cyan colour
+in two or three steps. Saturated coloured light only, and every colour comes from a source in the place: a
+coloured key from the main source (the sky, a street lamp, a neon sign), a complementary rim only where a second
+real source sits on the other side, warm orange windows. Distant buildings soft through slightly misaligned magenta and cyan colour
 fringes instead of blur. Fine paper grain over the whole frame. The scene is empty of characters.
 
 **Sheet:** Character turnaround, stylised 3D character render drawn over like a printed comic book: the same
@@ -254,12 +255,15 @@ few drawn strand lines. Hand-inked lines only inside the forms: eyelid creases, 
 brow knots, nose wings, cheek and cloth folds; no outline around the silhouette. Skin and cloth in painted
 gouache with brush stipple, light in two or three flat steps, a halftone dot screen where light turns into
 shadow (dots small on the light side, growing into the shadow), diagonal line hatching in the deepest folds,
-flat white shapes for speculars and catchlights. Lit by a magenta key from the left and a cyan rim from the
-right.
+flat white shapes for speculars and catchlights. Lit evenly by soft neutral white studio light, with no
+coloured key and no coloured rim; the scenes give the light.
 
-**Anchor lessons (2026-12-08, Nano Banana 2.1):** text alone falls to the drawn half: plates and sheets came back as flat outlined comic illustration with a black line round every silhouette. What fixed it: open the prompt with "a still from a modern stylised 3D CG animated feature film", say "a real 3D render, not a drawing", attach a few close surface patches (skin with halftone and hatching, a fringed distant skyline; no whole faces) with "copy only their surface treatment", and for the sheet also attach the approved plate. Write that the print layer is visible on the full-body figures too, or it only appears in the close-up. Ask for "one continuous grey ground with no horizon or floor line" (round two split into black over grey). A thin contour on the jaw still creeps in; acceptable. Keep the design away from the source film's cast: a red jacket on a teen with twists read as its lead, so the anchor courier became a woman with a high ponytail.
+**Anchor lessons (2026-12-08, Nano Banana 2.1):** text alone falls to the drawn half: plates and sheets came back as flat outlined comic illustration with a black line round every silhouette. What fixed it: open the prompt with "a still from a modern stylised 3D CG animated feature film", say "a real 3D render, not a drawing", attach a few close surface patches (skin with halftone and hatching, a fringed distant skyline; no whole faces) with "copy only their surface treatment", and for the sheet also attach the approved plate. Write that the print layer is visible on the full-body figures too, or it only appears in the close-up. Ask for "one continuous grey ground with no horizon or floor line" (round two split into black over grey). A thin contour on the jaw still creeps in; acceptable. Keep the design away from the source film's cast: a red jacket on a teen with twists read as its lead, so the anchor courier became a woman with a high ponytail. The first anchor sheet and texture
+had a magenta rim on one side and cyan on the other baked into skin and hair. On 2026-12-11 both were relit to
+neutral with an image edit ("keep everything, change only the lighting"), which kept the design, face and
+print. The plate keeps its neon, since every coloured light in it comes from a lamp or sign in the frame.
 
-**Style:** Stylised 3D animation drawn and printed like a comic book. Full 3D volume; hand-inked lines sit inside the forms and never outline the silhouette. Tone is printed: halftone dots in the shadow turn, line hatching in deep shadow, flat light in two or three steps. Out-of-focus areas split into offset magenta and cyan fringes, never blur. Light is saturated: a strong coloured key, a complementary rim. Acting is on twos; each line lands on a pose held 0.5 to 1 s, then the next move snaps in; fast action goes to ones for a few frames. The camera moves smoothly on every frame. No motion blur: speed is smears, multiples, speed lines and streaked colour trails. Effects are flat drawn 2D shapes. Paper grain on every frame. Every surface is rendered as on the texture sheet.
+**Style:** Stylised 3D animation drawn and printed like a comic book. Full 3D volume; hand-inked lines sit inside the forms and never outline the silhouette. Tone is printed: halftone dots in the shadow turn, line hatching in deep shadow, flat light in two or three steps. Out-of-focus areas split into offset magenta and cyan fringes, never blur. Light is saturated and comes from the scene's own sources: a strong coloured key from the main source, a complementary rim only from a second real source. Acting is on twos; each line lands on a pose held 0.5 to 1 s, then the next move snaps in; fast action goes to ones for a few frames. The camera moves smoothly on every frame. No motion blur: speed is smears, multiples, speed lines and streaked colour trails. Effects are flat drawn 2D shapes. Paper grain on every frame. Every surface is rendered as on the texture sheet.
 
 **Camera:** live-action handheld with small drift and corrections, even on dialogue. State lens as a field of
 view. Extreme close-ups that crop forehead and chin (eyes, a reflection in a pupil); strong foreground framing
@@ -276,7 +280,37 @@ trap drums and vocal chops, cut to accents rather than to a beat grid. Add score
 **Locks:** "ink lines stay inside the forms and never outline the silhouette"; "halftone dots stay in the shadow
 turn, not on lit areas"; "out-of-focus areas split into colour fringes, never blur"; "character acting stays on
 twos with held poses while the camera moves on ones"; "no motion blur"; "light stays saturated and coloured in
-every shot".
+every shot"; "the rim comes from <the named source> and stays on that side of the world, so it moves to the other
+side of the frame on a reverse angle".
+
+**Light rule (trailer check, 2026-12-11):** the source never keeps one key and rim pair. Each scene is lit by
+what is in it: a red rim from the red window beside the lead, soft lavender with no coloured rim in the snow
+world, warm brown with no rim for the mother, cyan-yellow-magenta only in a stylised flashback. Magenta and cyan
+is one pair of many. So: (1) sheets and heads are lit flat and neutral, never with the scene's colours baked in
+(one test sheet had magenta left and cyan right on both the front and the back view, and the video wore it in
+every shot like a costume); (2) the prompt names each light by its place in the world ("the magenta sunset sky to
+the west", "the cyan neon sign on the water tower"), never by screen side, and gives every colour a source;
+(3) in the timeline, each shot states which side of frame the key and rim fall on, worked out from where the
+camera faces; on a reverse angle they swap sides.
+
+**Light block that works (two 10 s Happy Wan tests, 2026-12-11):** a soft "dusk with two named sky lights"
+block removed the screen-locked rim, and the close-up rim followed the bright sky behind the head. But the wides
+went soft and evenly lit, the print layer thinned, and they read as ordinary feature CG. The keeper (user-approved)
+names **one hard key with a physical place** and restates the print in every segment:
+- 【Look】: "One hard light rules the world: `<source>`, `<where it sits>` (a hot orange sun disc just above the
+  western roofline), low and direct. Hard, sharp-edged light; every object casts a long crisp shadow stretching
+  away from it. Surfaces facing it are lit `<colour>` with a hard terminator; surfaces facing away fall into deep
+  `<fill colour>` shadow, three steps darker, filled only by `<the fill source>`. The contrast is strong in every
+  shot, wides included." Then one line on where it lands on the character from behind, from the front and
+  side-on.
+- Each timeline segment states the camera's direction in the world, which side of the frame the key and rim fall
+  on, and ends with "ink outlines and halftone dots in every shadow". With that in each segment the ink came back
+  on parapets, vents and ledges in the wides.
+- 【Style】 says "in every shot, wides as much as close-ups"; 【Locks】 repeats "ink outlines and halftone shadows
+  in every shot".
+Limits: Happy Wan still puts a sunset glow on whatever horizon the camera faces and draws no sun disc or long
+shadows. When a beat needs the lit side exactly right in a wide, light a keyframe for that angle first and animate
+from it (I2V). "Exactly four shots" was ignored (it cut six from four), so plan to trim in the edit.
 
 **Comic graphics (optional, per shot, never every shot):** a caption box with hand-lettered all-caps text; a
 split screen; radial speed lines behind a face at a peak; black energy dots and bubble dots around a power.

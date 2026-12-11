@@ -178,7 +178,7 @@ Every card in this family is built from two things that normally do not share a 
 **Line:** Hand-inked, brush-pen taper, only inside the forms (eyelids, lash line, brows, nose wings, folds); the silhouette is made by colour, not outline.
 **Shape:** Long stylised bodies with small heads and big hands and feet, angular graphic face planes, hair in chunky sculpted clumps.
 **Colour:** Saturated and coloured, never neutral: magenta and violet keys, cyan rims, red window light, warm gold for memories; skin takes the light colour fully.
-**Light:** One strong coloured key and a complementary rim from the opposite side, posterised into two or three flat steps with a hard terminator.
+**Light:** One strong coloured key and a complementary rim from the opposite side, each from a real source in the scene and changing with every location, posterised into two or three flat steps with a hard terminator. Never baked into the character.
 **Surface:** Painted gouache stipple in skin and walls; halftone dots growing into the shadow turn; diagonal line hatching in deep folds; offset magenta and cyan fringes where focus would blur; fine paper grain.
 **Motion:** Acting on twos with long held poses (0.5-1 s on a line), snapping to ones for a few frames on action; no motion blur, speed carried by smears, multiples, speed lines and streaked colour; 2D effects drawn flat.
 **Camera:** Live-action handheld drift over stepped acting; extreme close-ups, foreground framing, fisheye dutch wides for action, straight-down plunges, upside-down two-shots; rare long-held wides.
